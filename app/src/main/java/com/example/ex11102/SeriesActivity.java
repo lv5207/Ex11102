@@ -40,7 +40,7 @@ public class SeriesActivity extends AppCompatActivity implements AdapterView.OnI
         int firstTerm = gi.getIntExtra("first", 0);
         int step = gi.getIntExtra("step", 1);
 
-        boolean clicked = false;
+        clicked = false;
         series = generateSeries(firstTerm, step, base);
 
         ArrayAdapter<String> adp = new ArrayAdapter<String>(this, androidx.appcompat.R.layout.support_simple_spinner_dropdown_item, series);
