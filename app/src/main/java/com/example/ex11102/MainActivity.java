@@ -42,12 +42,11 @@ public class MainActivity extends AppCompatActivity {
         btnViewSeries = findViewById(R.id.btnViewSeries);
 
         btnViewSeries.setOnClickListener(new View.OnClickListener() {
-            @Override
-
             /**
              * Get the data and send it to the other activity.
              * @param view The view which was clicked
              */
+            @Override
             public void onClick(View view) {
 
                 // Which base was chosen by the user? If none, don't send the data
